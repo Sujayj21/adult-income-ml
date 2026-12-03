@@ -1,0 +1,92 @@
+{
+  "n_samples": 48842,
+  "n_features": 14,
+  "num_features": [
+    "age",
+    "fnlwgt",
+    "education-num",
+    "capital-gain",
+    "capital-loss",
+    "hours-per-week"
+  ],
+  "cat_features": [
+    "workclass",
+    "education",
+    "marital-status",
+    "occupation",
+    "relationship",
+    "race",
+    "sex",
+    "native-country"
+  ],
+  "positive_rate": 0.23928176569346055,
+  "test_size": 0.2,
+  "best_model": "Gradient Boosting",
+  "results": {
+    "Logistic Regression": {
+      "accuracy": 0.8523902139420616,
+      "precision": 0.7413793103448276,
+      "recall": 0.5885372112917023,
+      "f1": 0.6561754887935145,
+      "roc_auc": 0.9042148127759706,
+      "train_time_s": 0.84
+    },
+    "Random Forest": {
+      "accuracy": 0.8565871634763026,
+      "precision": 0.7346019028542814,
+      "recall": 0.6274593669803251,
+      "f1": 0.6768166089965398,
+      "roc_auc": 0.9053956508230439,
+      "train_time_s": 1.43
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8757293479373528,
+      "precision": 0.7899896800825593,
+      "recall": 0.6548331907613345,
+      "f1": 0.7160898035547241,
+      "roc_auc": 0.9288184401713904,
+      "train_time_s": 2.73
+    }
+  },
+  "top_features": [
+    "fnlwgt",
+    "age",
+    "marital-status",
+    "capital-gain",
+    "hours-per-week",
+    "relationship",
+    "occupation",
+    "education-num",
+    "education",
+    "workclass",
+    "capital-loss",
+    "native-country"
+  ],
+  "classification_report_best": {
+    "<=50K": {
+      "precision": 0.8969480270718938,
+      "recall": 0.9452294442201588,
+      "f1-score": 0.920456034595728,
+      "support": 7431.0
+    },
+    ">50K": {
+      "precision": 0.7899896800825593,
+      "recall": 0.6548331907613345,
+      "f1-score": 0.7160898035547241,
+      "support": 2338.0
+    },
+    "accuracy": 0.8757293479373528,
+    "macro avg": {
+      "precision": 0.8434688535772266,
+      "recall": 0.8000313174907466,
+      "f1-score": 0.818272919075226,
+      "support": 9769.0
+    },
+    "weighted avg": {
+      "precision": 0.8713498475999865,
+      "recall": 0.8757293479373528,
+      "f1-score": 0.8715453735071962,
+      "support": 9769.0
+    }
+  }
+}
